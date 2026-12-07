@@ -157,25 +157,29 @@ Despite its popularity, I haven't at all needed it in my projects so far.
 The scripting language of the web, I've mostly used it for [Anki](https://apps.ankiweb.net/) templates, of all things. I have used React JSX, but I suppose it is different enough to separate.
 
 ## Languages I'm eager to try
-![Zig Badge](https://img.shields.io/badge/Zig-blue?style=flat-square&logo=zig&logoColor=white&labelColor=%23222222&color=%23fe0048)
+![Go Badge](https://img.shields.io/badge/Go-blue?style=flat-square&logo=go&logoColor=white&labelColor=%23222222&color=%23fe0048)
 
-Although I do like OOP, I'm curious to try a language without it that is imperative and isn't C. I also like that it prioritises interopability with C, and its focus on memory control over Rust's memory safety may also be interesting to compare.
+To be honest, I know very little of Go and its usefulness, but I do know it was built by Google, so it's got to be interesting.
+
+![Kotlin Badge](https://img.shields.io/badge/Kotlin-blue?style=flat-square&logo=kotlin&logoColor=white&labelColor=%23222222&color=%23fe0048)
+
+Java has been given a much needed upgrade. Does that mean all of its problems are solved? Probably not, but I think it'd be interesting to at least give Kotlin a try.
 
 ![Carbon Badge](https://img.shields.io/badge/Carbon-blue?style=flat-square&logo=google&logoColor=white&labelColor=%23222222&color=%23fe0048)
 
 Although still experimental, I'm very curious to see how this project compares not only to C++, but to Rust as well, as the latter would likely be its biggest competitor.
 
-![Go Badge](https://img.shields.io/badge/Go-blue?style=flat-square&logo=go&logoColor=white&labelColor=%23222222&color=%23fe0048)
+![Nadeshiko](https://img.shields.io/badge/なでしこ-blue?style=flat-square&logo=4chan&logoColor=white&labelColor=%23222222&color=%23fe0048)
 
-To be honest, I know very little of Go and its usefulness, but I do know it was built by Google, so it's got to be interesting.
+A programming language that reads like (fairly) normal Japanese sentences! Besides being good Japanese practice, is also interesting to explore how languages with more structured and consistent grammar than English fair as programming languages.
+
+![Zig Badge](https://img.shields.io/badge/Zig-blue?style=flat-square&logo=zig&logoColor=white&labelColor=%23222222&color=%23fe0048)
+
+Although I do like OOP, I'm curious to try a language without it that is imperative and isn't C. I also like that it prioritises interopability with C, and its focus on memory control over Rust's memory safety may also be interesting to compare.
 
 ![Verse Badge](https://img.shields.io/badge/Verse-blue?style=flat-square&logo=unrealengine&logoColor=white&labelColor=%23222222&color=%23fe0048)
 
 Epic Games's new language for [Unreal Engine](https://www.unrealengine.com/) as an alternative to C++, more suited for the demands of game development! Very interesting indeed.
-
-![Kotlin Badge](https://img.shields.io/badge/Kotlin-blue?style=flat-square&logo=kotlin&logoColor=white&labelColor=%23222222&color=%23fe0048)
-
-Java has been given a much needed upgrade. Does that mean all of its problems are solved? Probably not, but I think it'd be interesting to at least give Kotlin a try.
 
 ![Ruby](https://img.shields.io/badge/Ruby-blue?style=flat-square&logo=ruby&logoColor=white&labelColor=%23222222&color=%23fe0048)
 
@@ -185,15 +189,11 @@ Not even sure how I came across Ruby, but given how its syntax is so different f
 
 An extension of Haskell that makes it multi-paradigm, I must try it out sometime.
 
-![Fortran](https://img.shields.io/badge/Fortran-blue?style=flat-square&logo=fortran&logoColor=white&labelColor=%23222222&color=%23fe0048)
-
-The first high-level language ever created! On first glance, it looked nothing like I expected (which was for it to just be a simpler C), and I HAVE to try out its seemingly maths-based type system (e.g. "Real"s instead of "Float"s).
-
 ![Lisp](https://img.shields.io/badge/Lisp-blue?style=flat-square&logo=commonlisp&logoColor=white&labelColor=%23222222&color=%23fe0048)
 
 The second high-level language ever created, and it's... functional??? Well, it certainly incorporates concepts from functional programming, and I'm honestly just shocked that the world's 2nd language wasn't just a Fortran clone.
 
-![Nadeshiko](https://img.shields.io/badge/なでしこ-blue?style=flat-square&logo=4chan&logoColor=white&labelColor=%23222222&color=%23fe0048)
+![Fortran](https://img.shields.io/badge/Fortran-blue?style=flat-square&logo=fortran&logoColor=white&labelColor=%23222222&color=%23fe0048)
 
-A programming language that reads like (fairly) normal Japanese sentences! Besides being good Japanese practice, is also interesting to explore how languages with more structured and consistent grammar than English fair as programming languages.
+The first high-level language ever created! On first glance, it looked nothing like I expected (which was for it to just be a simpler C), and I HAVE to try out its seemingly maths-based type system (e.g. "Real"s instead of "Float"s).
 </details>
