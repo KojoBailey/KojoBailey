@@ -78,11 +78,15 @@ Despite this, I only fluently speak English, pero mi español no es terrible y l
 </div>
 
 ## Languages I've used "properly"
-[![Languages I've used](https://skillicons.dev/icons?i=cpp,mojo,haskell,cs,react,godot,lua)](https://skillicons.dev)
+[![Languages I've used](https://skillicons.dev/icons?i=cpp,swift,mojo,haskell,cs,react,godot,lua)](https://skillicons.dev)
 
 ![C++ Badge](https://img.shields.io/badge/C%2B%2B-blue?style=flat-square&logo=cplusplus&labelColor=%23222222&color=%23fe0048) [![C++ Example 1](https://img.shields.io/badge/binary%2B%2B-blue?style=flat-square)](https://github.com/KojoBailey/binary-cpp-library) [![C++ Example 2](https://img.shields.io/badge/NUCC%2B%2B-blue?style=flat-square)](https://github.com/KojoBailey/nucc-cpp-library) [![C++ Example 3](https://img.shields.io/badge/FreeWare-blue?style=flat-square)](https://github.com/KojoBailey/freeware)
 
 My current "main" language. Started learning it for modding, and have kept developing software in it since, although I'm now looking for modern alternatives.
+
+![Swift Badge](https://img.shields.io/badge/Swift-blue?style=flat-square&logo=swift&labelColor=%23222222&color=%23fe0048) [![Swift Example 1](https://img.shields.io/badge/Doomsday-blue?style=flat-square)](https://github.com/KojoBailey/doomsday-swift) [![Swift Example 2](https://img.shields.io/badge/Multiplication-Division_Table-blue?style=flat-square)](https://github.com/KojoBailey/multiplication-division-table-swift)
+
+What I would consider to be the most progressive language in the space right now. Although it is most well-known and used in the development of Apple software, I am looking for ways to use it for other, cross-platform projects.
 
 ![Mojo Badge](https://img.shields.io/badge/Mojo🔥-blue?style=flat-square&logo=fireship&labelColor=%23222222&color=%23fe0048) [![Mojo Example 1](https://img.shields.io/badge/XFBIN_Parser-blue?style=flat-square)](https://github.com/KojoBailey/xfbin-parser-mojo) [![Mojo Example 2](https://img.shields.io/badge/Game_of_Life-blue?style=flat-square)](https://github.com/KojoBailey/mojo-game-of-life)
 
