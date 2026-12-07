@@ -84,7 +84,7 @@ Despite this, I only fluently speak English, pero mi español no es terrible y l
 
 My current "main" language. Started learning it for modding, and have kept developing software in it since, although I'm now looking for modern alternatives.
 
-![Swift Badge](https://img.shields.io/badge/Swift-blue?style=flat-square&logo=swift&labelColor=%23222222&color=%23fe0048) [![Swift Example 1](https://img.shields.io/badge/Doomsday-blue?style=flat-square)](https://github.com/KojoBailey/doomsday-swift) [![Swift Example 2](https://img.shields.io/badge/Multiplication-Division_Table-blue?style=flat-square)](https://github.com/KojoBailey/multiplication-division-table-swift)
+![Swift Badge](https://img.shields.io/badge/Swift-blue?style=flat-square&logo=swift&labelColor=%23222222&color=%23fe0048) [![Swift Example 1](https://img.shields.io/badge/Doomsday-blue?style=flat-square)](https://github.com/KojoBailey/doomsday-swift) [![Swift Example 2](https://img.shields.io/badge/Multiplication_Division_Table-blue?style=flat-square)](https://github.com/KojoBailey/multiplication-division-table-swift)
 
 What I would consider to be the most progressive language in the space right now. Although it is most well-known and used in the development of Apple software, I am looking for ways to use it for other, cross-platform projects.
 
